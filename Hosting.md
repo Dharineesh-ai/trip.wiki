@@ -1,18 +1,18 @@
-Hosting with Apache Web Server
+1. Hosting with Apache Web Server
 
 # Overview:
 
 Welcome to the Hosting with Apache Web Server page! In this section, we will explore the basics of hosting your website using the Apache web server. Apache is one of the most widely used and versatile web servers globally, known for its reliability, flexibility, and open-source nature. Whether you're a beginner or an experienced developer, Apache provides a robust platform for serving web content.
 
 Table of Contents:
-Introduction to Apache
-Installation
-Configuration
-Virtual Hosts
-Security
-Performance Optimization
-Troubleshooting
-Additional Resources
+* Introduction to Apache
+* Installation
+* Configuration
+* Virtual Hosts
+* Security
+* Performance Optimization
+* Troubleshooting
+* Additional Resources
 
 Introduction to Apache
 Apache HTTP Server, commonly referred to as Apache, is a powerful and feature-rich web server software. It is open-source, cross-platform, and supports various operating systems, making it a popular choice for hosting websites. Apache is highly extensible and can be customized to suit the needs of different web applications.
